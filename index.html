@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Amazing Pet Team</title>
+    <style>
+        /* --- CSS STYLES --- */
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #eef2f3;
+            color: #333;
+        }
+
+        /* NAVIGATION - Using POSITION property */
+        /* 'sticky' keeps the menu at the top of the screen */
+        nav {
+            background-color: #2c3e50;
+            padding: 15px 0;
+            position: sticky; 
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        nav li {
+            display: inline;
+            margin: 0 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        header {
+            text-align: center;
+            padding: 50px 20px;
+            background-color: #3498db;
+            color: white;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        /* TEAM CARD */
+        .member-card {
+            background: white;
+            margin-bottom: 30px;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            /* Important: Clearfix to contain the floated image */
+            overflow: hidden; 
+            clear: both;
+        }
+
+        /* IMAGE - Using FLOAT property */
+        /* This moves the image to the left and wraps text to the right */
+        .pet-img {
+            float: left;
+            width: 150px;
+            height: 150px;
+            margin-right: 25px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #f1c40f;
+        }
+
+        .info h2 {
+            margin-top: 0;
+            color: #2c3e50;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            font-size: 0.9rem;
+            color: #7f8c8d;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Section -->
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#pets">Our Pets</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header id="home">
+        <h1>Meet My Pet Team</h1>
+        <p>A group of very special and talented animals!</p>
+    </header>
+
+    <div class="container" id="pets">
+        
+        <!-- Member 1: The Cat -->
+        <section class="member-card">
+            <img src="https://as1.ftcdn.net/jpg/04/20/60/72/220_F_420607215_RCvCteFVtZYmmutVuSu6uGzcmV2ivYtD.jpg" alt="Luna the Cat" class="pet-img">
+            <div class="info">
+                <h2>Luna the Cat</h2>
+                <p>Luna is a very calm cat. She loves sleeping in the sun for many hours. She is very friendly and likes to eat fish. Her favorite hobby is playing with a small red ball in the living room.</p>
+            </div>
+        </section>
+
+        <!-- Member 2: The Dog -->
+        <section class="member-card">
+            <img src="https://t4.ftcdn.net/jpg/03/60/29/35/240_F_360293533_IfbjKIXcOqQledIa80pg3W2uBjmvV8je.jpg" alt="Max the Dog" class="pet-img">
+            <div class="info">
+                <h2>Max the Dog</h2>
+                <p>Max is a happy golden retriever. He is very active and loves running in the park. He can sit and stay when you ask him. He is the best friend because he always waits for me at the door.</p>
+            </div>
+        </section>
+
+        <!-- Member 3: The Rat -->
+        <section class="member-card">
+            <img src="https://as1.ftcdn.net/jpg/01/20/67/40/1000_F_120674038_ZqZbdRhKmf80jhdmG2FdWZJe0lCDhaU6.jpg" alt="Pip the Rat" class="pet-img">
+            <div class="info">
+                <h2>Pip the Rat</h2>
+                <p>Pip is a small and very smart rat. He likes to explore new places and find snacks. He is very clean and enjoys playing with his brothers. He can learn many tricks very quickly!</p>
+            </div>
+        </section>
+
+        <!-- Member 4: The Chameleon -->
+        <section class="member-card">
+            <img src="https://as2.ftcdn.net/jpg/02/44/41/13/1000_F_244411364_hXAywIzgmJ8vH8jUzdcyh3MucNN7Y1u6.jpg" alt="Leon the Chameleon" class="pet-img">
+            <div class="info">
+                <h2>Leon the Chameleon</h2>
+                <p>Leon is a quiet and interesting pet. He can change his color when he feels happy or cold. He moves very slowly and likes to sit on green plants. He is very cool to watch every day.</p>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2024 My Pet Team Project</p>
+    </footer>
+
+</body>
+</html>
